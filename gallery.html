@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gallery</title>
+        <style>
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                font-family: Arial;
+                margin: 0;
+            }
+            nav {
+                background-color: #8b0000;
+                padding: 10px;
+                text-align: center;
+                position: sticky;
+                top: 0;
+            }
+            nav a {
+                color: white;
+                margin: 8px;
+                text-decoration: none;
+            }
+            section {
+                padding: 20px;
+            }
+            .gallery {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 15px;
+            }
+            .gallery div {
+                text-align: center;
+            }
+            .gallery img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+            }
+            p {
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Gallery</h1>
+        <nav>
+            <a href="#campus">Campus</a>
+            <a href="#Bldgs">Buildings</a>
+            <a href="#classroom">Classrooms</a>
+            <a href="#labs">Labs</a>
+            <a href="#halls">Auditorium</a>
+            <a href="#hostel">Hostel</a>
+            <a href="#sports">Sports</a>
+            <a href="#canteen">Canteen</a>
+        </nav>
+        <section id="campus">
+            <h2>Campus</h2>
+            <div class="gallery">
+                <img src="vidyavihar.jpeg">
+                <img src="campus.png">
+                <img src="Campusa.jpg">
+            </div>
+        </section>
+        <section id="Bldgs">
+            <h3>Buildings</h3>
+            <div class="gallery">
+                <div><img src="Engineering.jpg"><p>Aryabhatta</p></div>
+                <div><img src="auro.jpeg"><p>Aurobindo</p></div>
+                <div><img src="bhaskar.jpg"><p>Bhaskaracharya</p></div>
+                <div><img src="Mgmt.gif"><p>Chanakya</p></div>
+                <div><img src="ssc.jpeg"><p>Eklavya</p></div>
+                <div><img src="ayurvihar.jpg"><p>Medical College(Ayurvihar)</p></div>
+                <div><img src="kj.avif"><p>KJSCA</p></div>
+                <div><img src="kjssc.png"><p>KJSSC</p></div>
+                <div><img src="sk.jpeg"><p>SK Somaiya</p></div>
+                <div><img src="school.avif"><p>School</p></div>
+            </div>
+        </section>
+        <section id="classroom">
+            <h2>Classroom</h2> 
+            <div class="gallery">
+                <img src="class1.jpeg">
+                <img src="class2.jpg">
+                <img src="class3.jpg">
+                <img src="class4.webp">
+                <img src="class5.webp">
+                <img src="class6.webp">
+            </div>
+        </section>
+        <section id="labs">
+            <h2>Labs</h2> 
+            <div class="gallery"> 
+                <img src="l1.jpg">
+                <img src="lab.webp">
+                <img src="cl.webp">
+                <img src="cl1.jpg">
+            </div>
+        </section>
+        <section id="halls">
+            <h2>Auditorium</h2> 
+            <div class="gallery"> 
+                <img src="audi.webp">
+                <img src="audit.jpeg">
+                <img src="audito.webp">
+                <img src="auditorium.jpg">
+                <img src="auditorium1.jpg">
+                <img src="1.webp">
+                <img src="2.jpeg">
+            </div>
+        </section>
+        <section id="hostel">
+            <h2>Hostel</h2> 
+            <div class="gallery">
+                <div><img src="ashtavakra.webp"><p>Ashtavakra(Ayurvihar)</p></div>
+                <div><img src="maitreyi.jpeg"><p>Maitreyi(Vidyavihar)</p></div>
+                <div><img src="sandipani.png"><p>Sandipani(Vidyavihar)</p></div>
+                <div><img src="polythenic.avif"><p>Polytechnic(Vidyvihar)</p></div>
+            </div>
+        </section>
+        <section id="sports">
+            <h2>Sports</h2> 
+            <div class="gallery"> 
+                <img src="chess.jpeg">
+                <img src="eklavya.jpeg">
+                <img src="ground.webp">
+                <img src="turf.jpeg">
+                <img src="court.png">
+                <img src="court1.png">
+                <img src="fbc.avif">
+                <img src="cricket.png">
+                <img src="skating.png">
+                <img src="swimming.jpeg">
+                <img src="tennis.png">
+                <img src="gym.jpeg">
+            </div>
+        </section>
+        <section id="canteen">
+            <h2>Canteen</h2> 
+            <div class="gallery"> 
+                <img src="canteen.png">
+                <img src="new.jpeg">
+                <img src="siddhi.webp">
+                <img src="maggie.jpeg">
+                <img src="Mess.jpeg">
+            </div>
+        </section>
+        <a href="index.html" class="back-btn">⬅ Back to Main</a>
+    </body>
+</html>

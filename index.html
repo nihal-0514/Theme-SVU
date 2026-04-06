@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Somaiya Vidyavihar University</title>
+        <style>
+            body
+            {
+                background-color: rgb(246, 215, 215);
+                margin: 0;
+                font-family: Arial;
+            }
+            header
+            {
+             
+                color: aliceblue;
+                position: relative;
+            }
+            h1,h2,h3,h4,h5
+            {
+                color: crimson;
+                border-radius: 5px;
+                text-align: center;
+                text-decoration: underline;    
+            }
+            section
+            {
+                padding: 40px;
+            }
+            nav
+            {
+                background-color: rgb(249, 151, 151) ;
+                text-align: center;
+                font-weight: bold;
+                margin: 0;
+                padding: 10px;
+                position: sticky;
+                top: 0;
+                z-index: 1000;
+            }
+            nav a
+            {
+                color: rgb(99, 4, 4);
+                font-weight: bold;
+                margin: 10px;
+            }
+            nav a:hover
+            {
+                color: aliceblue;
+            }
+            p
+            {
+                color: black;
+            }
+            .campus-container 
+            {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 30px;
+            }
+            .campus-card 
+            {
+                text-decoration: none;
+                color: black;
+                background-color: white;
+                border-radius: 12px;
+                overflow: hidden;
+                height: 250px;
+                width: 250px;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+                transition: 0.3s;
+                }
+            .campus-card img 
+            {
+                width: 100%;
+                height: 160px;
+            }
+            .campus-card p 
+            {
+                padding: 10px;
+                font-weight: bold;
+            }
+            .campus-grid
+            {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr); /* 3 images in one row */
+                gap: 20px;
+                padding: 20px;
+            }
+            .campus-box 
+            {
+                background-color: white;
+                border-radius: 10px;
+                text-align: center;
+                padding: 10px;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+                transition: 0.3s;
+            }
+            .campus-box img 
+            {
+                width: 100%;
+                height: 180px;
+
+                border-radius: 10px;
+            }
+            .campus-box:hover 
+            {
+                transform: scale(1.05);
+            }
+            .academic-container 
+            {
+                display: flex;
+                justify-content: center;
+                gap: 30px;
+                flex-wrap: wrap;
+            }
+            .academic-box 
+            {
+                background-color: white;
+                padding: 20px;
+                width: 250px;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            }
+            .academic-box h3 
+            {
+                text-align: center;
+            }
+            .academic-box ul 
+            {
+                padding-left: 20px;
+            }
+            .card 
+            {
+                background-color: white;
+                width: 250px;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+                text-decoration: none;
+                color: black;
+                transition: 0.3s;
+            }
+            .card:hover 
+            {
+                transform: scale(1.05);
+            }
+        </style>
+    </head>
+    <body>
+         <nav>
+               <a href="#home">Home</a>
+               <a href="#about">About</a>
+               <a href="#campus">Campus</a>
+               <a href="#academics">Academics</a>
+               <a href="#admission">Admission</a>
+               <a href="#facilities">Facilities</a>
+               <a href="gallery.html">Gallery</a>
+               <a href="#contact">Contact</a>
+            </nav>
+        <header id="home">
+            
+            <h1 style="text-align: center;">Welcome to Somaiya Vidyvihar University</h1>
+            <a href="https://www.somaiya.edu/en/" target="_blank">
+            <img src="SVU.png" alt="Somaiya University" width="300" style="display:block; margin:auto;">
+            </a>
+            <section>
+            <p>Somaiya Vidyavihar University has established itself as a leading educational institution across the globe. It is proudly the first private university in Mumbai. Keeping up with our education standard and constantly evolving, we have opened up an array of options for the students to choose from.</p>
+            <p>We've introduced a never-done-before academic flexibility with a wide choice of multidisciplinary activities. Apart from this, the University has introduced an exclusive Students Exchange Program, Collaborative and Inclusive Learning and various Academic Programmes.</p>
+            <p>The leaders of Somaiya Vidyavihar University have designed every aspect of the University keeping the international educational demand in mind. It is global in the reach of its ideas and universal in its service.</p>
+            </section>
+        </header>
+        <section id="about">
+            <h2> About SVU</h2>
+            <ul>
+                <li>Our Vision</li>
+                <p>Shri Karamshi Jethabhai Somaiya's first initiative in education was the founding of a school in 1942 in rural Maharashtra, to provide quality holistic education.</p>
+                <p>It was founded on the belief that education is an important pillar of nation-building with the power to change lives, and that it is the duty of the privileged to provide education to the needy.</p>
+                <p>He later founded the Girivanvasi Pragati Mandal, The K J Somaiya Medical Trust, Girivanvasi Education Trust and sister institutions to make great citizens of India and the World. In the words of Swami Vivekananda, “We want that education by which character is formed, strength of mind is increased, the intellect expanded, and by which one can stand on one’s own feet.” We have now grown into a multi-disciplinary and multi-campus education institution with over 1500 faculty, and 39000+ students.</p>
+                <li>Our History</li>
+                <p>An all-round education must integrate Indian culture, values & morality into the curriculum.</p>
+                <p>Shri Karamshi Jethabhai Somaiya's first initiative in education was the founding of Somaiya Vidyavihar Mandir school in 1942 in rural Maharashtra (Kopargaon taluka), to provide quality holistic education. It was founded on the belief that education is an important pillar of nation-building with the power to change lives, and that it is the duty of the privileged to provide education to the needy.</p>
+                <p>Shri K J Somaiya guided Somaiya Vidyavihar until 1999; his son Dr S K Somaiya was at the helm of affairs till 2010. Presently, Shri Samir Somaiya, a Cornell University and Harvard University alumnus, serves as the President.</p>
+                <p>At Somaiya Vidyavihar, we want to create an education institution that is proudly Indian, world class in research and universal in the reach of ideas. Somaiya Vidyavihar comprises 34 allied institutions, with more than 39,000 students and 1,500 faculty. These educational institutes are spread across two widespread main campuses in Vidyavihar and Ayurvihar in Sion, both located in the heart of Mumbai. A number of smaller campuses across rural Maharashtra, Karnataka, Gujarat and Madhya Pradesh are also managed by the Trust. The Somaiya educational institutions offer a wide range of programs at the undergraduate, Post-Graduate, and Doctoral levels. The Somaiya Vidyavihar campus also offers vocational programs, in addition to junior colleges and schools in English, Gujarati, and Marathi medium from pre-primary level onwards.</p>
+                <p>Somaiya Vidyavihar fosters an ecosystem that excels in education, research, consultancy, and service. It is a place where knowledge is preserved, disseminated and new knowledge is created. It is well-known for its Science, Technology, Medicine, Engineering, Management, Social Sciences, Humanities, and Commerce programs, as well as for its studies in various Faiths and Cultures of India.</p> 
+                <li>Our Founders</li>
+                <p>K.J. Somaiya Founder of Somaiya Trust</p>       
+                <p>Dr. Shantilal K. Somaiya</p>        
+            </ul>
+        </section>
+        <section id="campus">
+            <h3>Campus</h3>
+            <div class="campus-grid">
+            <div class="campus-box">
+                <a href="https://www.somaiya.edu/en" target="_blank" class="campus-card">
+            <img src="vidyavihar.jpeg" alt="Vidyavihar Campus">
+            <p>Vidyavihar Campus (Mumbai)</p>
+            </a>
+            </div>
+            <div class="campus-box">
+                <a href="https://kjsmc.somaiya.edu.in/en" target="_blank" class="campus-card">
+            <img src="ayurvihar.jpg" alt="Ayurvihar Campus">
+            <p>Ayurvihar Campus (Sion)</p>
+                </a>
+            </div>
+            <div class="campus-box">
+                 <a href="https://www.kjscollege.com/" target="_blank" class="campus-card">
+            <img src="Kopargaon.avif" alt="Kopargaon Campus">
+            <p>Kopargaon Campus (Rural Maharashtra)</p>
+            </a>
+            </div>
+            <div class="campus-box">
+                <a href="https://www.nareshwadi.org/en" target="_blank" class="campus-card">
+                <img src="nareshwadi.png" alt="Nareshwadi">
+                <p>Nareshwadi Learning Centre (Dahanu)</p>
+                </a>
+            </div>
+            <div class="campus-box">
+                <a href="https://godavaribiorefineries.com/k-j-somaiya-english-medium-school-sameerwadi" target="_blank" class="campus-card">
+                    <img src="sameerwadi.jpg" alt="Sameerwadi">
+                    <p>Sameerwadi (Karnataka)</p>
+                </a>
+            </div>
+            <div class="campus-box">
+                <a href="https://www.somaiya-kalavidya.org/en" target="_blank" class="campus-card">
+                    <img src="Kutch.jpg" alt="kutch">
+                    <p>Somaiya Kala Vidya (Kutch)</p>
+                </a>
+            </div>
+            </div>
+        </section>
+        <section id="academics">
+            <h4>Academics</h4>
+             <div class="academic-container">
+        <div class="academic-box">
+            <a href="school.html" class="card">
+            <h3>Schools</h3>
+            <ul>
+                <li>Engineering</li>
+                <li>Management</li>
+                <li>Science</li>
+                <li>Commerce</li>
+                <li>Humanities</li>
+                <li>Medical</li>
+            </ul>
+            </a>
+        </div>
+        <div class="academic-box">
+            <a href="courses.html">
+            <h3>Courses</h3>
+            <ul>
+                <li>Undergraduate Programs</li>
+                <li>Postgraduate Programs</li>
+                <li>Doctoral (PhD)</li>
+            </ul>
+            </a>
+        </div>
+        <div class="academic-box">
+            <a href="high.html">
+            <h3>Highlights</h3>
+            <ul>
+                <li>Research & Innovation</li>
+                <li>Internship Opportunities</li>
+                <li>Global Exchange Programs</li>
+                <li>Flexible Learning System</li>
+            </ul>
+            </a>
+        </div>
+    </div>
+        </section>
+        <section id="admission">
+    <h2>Admissions</h2>
+
+    <div class="academic-container">
+
+        <div class="card">
+            <h3>Apply Online</h3>
+            <p>Students can apply through the official admission portal by filling out the online application form.</p>
+        </div>
+
+        <div class="card">
+            <h3>Eligibility Criteria</h3>
+            <p>Admission is based on academic performance and entrance exams depending on the selected program.</p>
+        </div>
+
+        <div class="card">
+            <h3>Entrance & Merit</h3>
+            <p>Programs like Engineering, Management, and others may require entrance exams or merit-based selection.</p>
+        </div>
+
+        <div class="card">
+            <h3>Documents Required</h3>
+            <p>Students need to submit mark sheets, ID proof, photographs, and other required documents.</p>
+        </div>
+
+        <div class="card">
+            <h3>Scholarships</h3>
+            <p>Various scholarships and financial aid options are available for eligible students.</p>
+        </div>
+
+        <div class="card">
+            <h3>Admission Confirmation</h3>
+            <p>Selected candidates must pay the fees and complete formalities to confirm admission.</p>
+        </div>
+        <p>
+    ⚠️ Note: Please visit the respective college or official website to enroll for your desired course. Admission procedures may vary depending on the program and institute.
+</p>
+    </div>
+</section>
+<section id="facilities">
+    <h2>Facilities</h2>
+    <div class="academic-container">
+        <div class="card">
+            <h3>📚 Library</h3>
+            <p>Well-equipped libraries with books, journals, and digital resources.</p>
+        </div>
+        <div class="card">
+            <h3>🔬 Laboratories</h3>
+            <p>Advanced labs for engineering, science, and medical research.</p>
+        </div>
+        <div class="card">
+            <h3>🏫 Hostel</h3>
+            <p>Safe and comfortable accommodation with modern amenities.</p>
+        </div>
+        <div class="card">
+            <h3>⚽ Sports Complex</h3>
+            <p>Indoor and outdoor sports facilities with gym and playgrounds.</p>
+        </div>
+        <div class="card">
+            <h3>🍴 Cafeteria</h3>
+            <p>Clean and hygienic food options across campus.</p>
+        </div>
+        <div class="card">
+            <h3>📶 Wi-Fi Campus</h3>
+            <p>High-speed internet available throughout the campus.</p>
+        </div>
+        <div class="card">
+            <h3>🚌 Transportation</h3>
+            <p>Bus services connecting campus with major city locations.</p>
+        </div>
+        <div class="card">
+            <h3>🏥 Medical Facilities</h3>
+            <p>On-campus healthcare services and medical support.</p>
+        </div>
+        <div class="card">
+            <h3>🎭 Auditorium</h3>
+            <p>Large auditoriums for events, seminars, and cultural programs.</p>
+        </div>
+        <div class="card">
+            <h3>💻 Computer Centers</h3>
+            <p>Fully equipped computer labs with latest software and systems.</p>
+        </div>
+        <div class="card">
+            <h3>🌿 Green Campus</h3>
+            <p>Eco-friendly environment with gardens and open spaces.</p>
+        </div>
+        <div class="card">
+            <h3>🔒 Security</h3>
+            <p>24/7 security with CCTV surveillance across campus.</p>
+        </div>
+    </div>
+    <p style="text-align: center;">
+        Note: Facilities may vary depending on the campus and institution.
+    </p>
+</section>
+<section id="contact">
+    <h2>Contact Information</h2>
+    <div class="academic-container">
+        <div class="card">
+            <h3>🏫 University Address</h3>
+            <p>
+                Somaiya Vidyavihar University,<br>
+                Vidyavihar (East),<br>
+                Mumbai - 400077,<br>
+                Maharashtra, India
+            </p>
+        </div>
+        <div class="card">
+            <h3>📞 Contact Numbers</h3>
+            <p>General Enquiry: +91 22 6728 3000</p>
+            <p>Admissions Office: +91 22 2102 5000</p>
+            <p>Student Help Desk: +91 22 6644 3000</p>
+        </div>
+        <div class="card">
+            <h3>📧 Email Support</h3>
+            <p>info@somaiya.edu</p>
+            <p>admissions@somaiya.edu</p>
+            <p>support@somaiya.edu</p>
+        </div>
+        <div class="card">
+            <h3>🌐 Official Website</h3>
+            <p>
+                <a href="https://www.somaiya.edu/en/" target="_blank">
+                    www.somaiya.edu
+                </a>
+            </p>
+        </div>
+        <div class="card">
+            <h3>🕒 Office Hours</h3>
+            <p>Monday – Friday: 9:00 AM – 5:00 PM</p>
+            <p>Saturday: 9:00 AM – 1:00 PM</p>
+            <p>Sunday: Closed</p>
+        </div>
+        <div class="card">
+            <h3>📍 Location</h3>
+            <p>
+                Vidyavihar Railway Station (East) is the nearest landmark.<br>
+                Easily accessible via Central Railway line, Mumbai.
+            </p>
+        </div>
+    </div>
+</section>
+<footer>
+    <p>@ Mohammad Nihal Shaikh </p>
+</footer>
+    </body>
+</html>

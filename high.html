@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Highlights - Somaiya</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: rgb(246, 215, 215);
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: crimson;
+            margin-top: 20px;
+        }
+
+        /* SAME STYLE AS CAMPUS */
+        .campus-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .campus-box {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .campus-box:hover {
+            transform: scale(1.05);
+        }
+
+        .campus-box h2 {
+            color: crimson;
+        }
+
+        .campus-box p {
+            font-size: 14px;
+        }
+
+        .back-btn {
+            display: block;
+            text-align: center;
+            margin: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            color: black;
+        }
+
+        .back-btn:hover {
+            color: crimson;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Academic Highlights</h1>
+
+<div class="campus-grid">
+
+    <div class="campus-box">
+        <h2>Multidisciplinary Learning</h2>
+        <p>Students can choose subjects across multiple disciplines for a flexible education.</p>
+    </div>
+
+    <div class="campus-box">
+        <h2>Flexible Curriculum</h2>
+        <p>Choice-based credit system allows personalized learning paths.</p>
+    </div>
+
+    <div class="campus-box">
+        <h2>Research & Innovation</h2>
+        <p>Focus on research through labs, innovation centers, and projects.</p>
+    </div>
+
+    <div class="campus-box">
+        <h2>Student Exchange</h2>
+        <p>Global exposure through international collaborations and exchange programs.</p>
+    </div>
+
+    <div class="campus-box">
+        <h2>Industry Exposure</h2>
+        <p>Internships, workshops, and live projects with industry partners.</p>
+    </div>
+
+    <div class="campus-box">
+        <h2>Modern Infrastructure</h2>
+        <p>Advanced labs, libraries, and smart classrooms for better learning.</p>
+    </div>
+
+</div>
+
+<a href="index.html" class="back-btn">⬅ Back to Main</a>
+
+</body>
+</html>

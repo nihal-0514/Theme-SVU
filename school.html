@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Schools - Somaiya</title>
+    <style>
+        body {
+    font-family: Arial;
+    background-color: rgb(246, 215, 215);
+    margin: 0;
+}
+h1 {
+    text-align: center;
+    color: crimson;
+    margin-top: 20px;
+}
+.school-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 40px;
+}
+.school-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+.school-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;   
+       
+    }
+.school-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.school-card h2 {
+    color: crimson;
+}
+.back-btn {
+    display: block;
+    text-align: center;
+    margin: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+.back-btn:hover {
+    color: crimson;
+}
+    </style>
+</head>
+<body>
+
+<h1>Schools</h1>
+        <div class="school-container">
+        <a href="https://ssbas.somaiya.edu/en" target="_blank" class="school-card">
+            <img src="auro.jpeg" alt="SSBAS">
+            <p>Somaiya School of Basic and Applied Sciences</p>
+        </a>
+        <a href="https://kjsce.somaiya.edu/en/" target="_blank" class="school-card">
+            <img src="Engineering.jpg" alt="Engineering">
+            <p>KJ Somaiya College of Engineering</p>
+        </a>
+        <a href="https://kjsmc.somaiya.edu.in/en" target="_blank" class="school-card">
+            <img src="ayurvihar.jpg" alt="Medical">
+            <p>KJ Somaiya Medical College</p>
+        </a>
+        <a href="https://kjsim.somaiya.edu/en/" target="_blank" class="school-card">
+            <img src="Mgmt.gif" alt="Management">
+            <p>KJ Somaiya Institute of Management</p>
+        </a>
+        <a href="https://polytechnic.somaiya.edu.in/polytechnic/updates/Noticeboard" target="_blank" class="school-card">
+            <img src="poly.png" alt="Polytechnic">
+            <p>KJ Somaiya Polytechnic</p>
+        </a>
+        <a href="https://kjssc.somaiya.edu.in/en/" target="_blank" class="school-card">
+            <img src="kj.avif" alt="Junior College">
+            <p>KJ Somaiya Junior College</p>
+        </a>
+    </div>
+<a href="index.html" class="back-btn">⬅ Back to Main</a>
+</body>
+</html>
